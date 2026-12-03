@@ -1,0 +1,11 @@
+name = "Polar Verity Sense"
+manufacturer = "Polar"
+category = "heart-rate"
+status = "fully-supported"
+connectivity = ["ble"]
+verified_version = "6.2.0"
+verified_date = "2026-12-03"
+verified_by = "Luigi311"
+features = ["heart-rate"]
+notes = ""
+manufacturer_url = "https://www.polar.com/us-en/products/accessories/polar-verity-sense"
